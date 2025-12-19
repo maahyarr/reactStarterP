@@ -1,0 +1,64 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+@import "tailwindcss";
+
+
+
+:root {
+  --yellow: rgb(255, 200, 57);
+  --light-bg: rgb(255, 245, 218);
+  --info-text: rgb(60, 60, 60);
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+}
+
+[id] {
+  scroll-margin-top: 30px;
+}
+
+.custom-container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .custom-container {
+    width: 95%;
+  }
+}
+
+@media (min-width: 1200px) {
+  .custom-container {
+    width: 1100px;
+  }
+}
+
+.article-title span {
+  transition: 0.5s;
+}
+
+.article:hover .article-title span {
+  background-color: white;
+}
+
+.why-housesale-image::before {
+  content: "";
+  width: 100px;
+  height: 400px;
+  display: block;
+  position: absolute;
+  background-color: var(--yellow);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: -1;
+  left: -54px;
+}
+
+@media (max-width: 1100px) {
+  .why-housesale-image::before {
+    display: none;
+  }
+}
