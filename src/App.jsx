@@ -1,4 +1,5 @@
 import "./App.css";
+import { FaArrowRight, FaPlus, FaChevronRight } from "react-icons/fa";
 
 function App() {
   return (
@@ -76,9 +77,8 @@ function App() {
               className="w-full h-[300px] md:h-[400px] object-cover"
             />
             <div className="article-title flex items-center pl-5 pt-7 gap-4">
-              <span className="text-xl bg-yellow-400 rounded-full w-8 h-8 text-center shadow-md">
-                {" "}
-                _{" "}
+              <span className="flex items-center justify-center bg-yellow-400 rounded-full w-8 h-8 shadow-md">
+                <FaArrowRight className="text-black text-sm" />
               </span>
               <p className="text-lg">Join test!</p>
             </div>
@@ -90,9 +90,8 @@ function App() {
               className="w-full h-[300px] md:h-[400px] object-cover"
             />
             <div className="article-title flex items-center pl-5 pt-7 gap-4">
-              <span className="text-xl bg-yellow-400 rounded-full w-8 h-8 text-center shadow-md">
-                {" "}
-                _{" "}
+              <span className="flex items-center justify-center bg-yellow-400 rounded-full w-8 h-8 shadow-md">
+                <FaArrowRight className="text-black text-sm" />
               </span>
               <p className="text-lg">Join test!</p>
             </div>
@@ -104,9 +103,8 @@ function App() {
               className="w-full h-[300px] md:h-[400px] object-cover"
             />
             <div className="article-title flex items-center pl-5 pt-7 gap-4">
-              <span className="text-xl bg-yellow-400 rounded-full w-8 h-8 text-center shadow-md">
-                {" "}
-                _{" "}
+              <span className="flex items-center justify-center bg-yellow-400 rounded-full w-8 h-8 shadow-md">
+                <FaArrowRight className="text-black text-sm" />
               </span>
               <p className="text-lg">Join test!</p>
             </div>
