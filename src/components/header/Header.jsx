@@ -1,3 +1,5 @@
+import Logo from "./Logo";
+
 export default function Header() {
   return (
     <header
@@ -5,9 +7,7 @@ export default function Header() {
       style={{ backgroundImage: "url('./assets/images/header_bg.jpg')" }}
     >
       <nav className="custom-container flex items-center justify-between">
-        <div className="text-2xl font-bold">
-          HOUS<span className="text-yellow-400">ESALE</span>
-        </div>
+       <Logo/>
         <ul className="flex gap-4">
           <li>
             <a href="#articles" className="text-white no-underline">
